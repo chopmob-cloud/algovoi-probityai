@@ -95,3 +95,10 @@ effect came from the request that was approved, nothing more.
 LICENCE
 
 Apache-2.0. Reuse with credit is welcome.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-evidence-readers`](https://github.com/chopmob-cloud/algovoi-evidence-readers): outside readers for Probity AI's evidence corpora
+- [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): the JWS compliance receipt verifier
+<!-- related:end -->
