@@ -99,6 +99,13 @@ Apache-2.0. Reuse with credit is welcome.
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **compliance** category — [browse the compliance category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Acompliance).
+
 - [`algovoi-evidence-readers`](https://github.com/chopmob-cloud/algovoi-evidence-readers): outside readers for Probity AI's evidence corpora
 - [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): the JWS compliance receipt verifier
+- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): Standalone reference verifier for AlgoVoi selective-disclosure audit bundles
+- [`algovoi-crest-joint-harness`](https://github.com/chopmob-cloud/algovoi-crest-joint-harness): AlgoVoi x Crest joint conformance harness (joint-harness-v0)
+- [`algovoi-ube`](https://github.com/chopmob-cloud/algovoi-ube): Independent Apache-2.0 conformance harness for NTI-1, plus a Keystone coverage map
+- [`algovoi-vcs`](https://github.com/chopmob-cloud/algovoi-vcs): AlgoVoi Verifiable Compliance Suite — public documentation and addon interfaces
+- [`algovoi-webhook-verifier`](https://github.com/chopmob-cloud/algovoi-webhook-verifier): Cryptographic verifier for AlgoVoi webhook signatures (v1 HMAC-SHA256 + v2 HKDF-SHA256/HMAC-SHA384)
 <!-- related:end -->
